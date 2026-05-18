@@ -1,0 +1,37 @@
+.hero {
+  background: url('tes.jpg') center/cover;
+  padding: 100px 40px;
+}
+
+.hero h1 {
+  font-size: 40px;
+  font-weight: bold;
+}
+
+.card img {
+  height: 200px;
+  object-fit: cover;
+}
+body {
+    background-color: #000000; 
+    color: #FFFFFF;    
+}
+body {
+    color: #87CEEB; 
+}
+.card-body h5 {
+    color: #00bfff; 
+}
+
+.card-body p {
+    color: #87CEEB; 
+}
+.navbar-brand, 
+.hero h1, .hero p, 
+footer {
+    color: #FFFFFFF !important; 
+}
+.hero {
+    background-color: #1a252f; 
+    padding: 60px 20px;
+}
